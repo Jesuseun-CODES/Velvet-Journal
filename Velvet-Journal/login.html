@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Velvet Journal</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E💜%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+    <button id="loginDarkMode">🌙</button>
+    <div class="login-container">
+
+        <a href="index.html" class="back-home">← Back to Home</a>
+
+        <div class="login-box">
+            <h1>Welcome Back!</h1>
+
+            <p class="login-description">
+                Sign in to continue your Velvet Journal experience.
+            </p>
+
+            <form id="loginForm">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" placeholder="Password" minlength="8" required>
+
+                <div class="login-options">
+                    <label class="remember">
+                        <input type="checkbox">
+                        Remember me
+                    </label>
+
+                    <a href="#">Forgot Password?</a>
+                </div>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p class="signup-text">
+                Don't have an account?
+                <a href="#">Sign Up</a>
+            </p>
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
